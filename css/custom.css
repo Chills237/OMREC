@@ -1,0 +1,201 @@
+/* Custom styles for OMREC Movers */
+
+/* Global Styles */
+body {
+    font-family: sans-serif;
+    background-color: aliceblue;
+}
+
+/* Header Styles */
+.navbar {
+    background-color: khaki !important;
+    padding: 20px 0;
+}
+
+.navbar-brand {
+    color: red !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-link {
+    color: black !important;
+    margin: 0 30px;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: orange !important;
+    background-color: lightgray;
+    border-radius: 10px;
+}
+
+/* Hero Section */
+.hero {
+    background-image: url('../images/truck4.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 0;
+    text-align: center;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: bolder;
+    color: orangered;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: orangered;
+    margin-bottom: 30px;
+}
+
+.hero .btn-hero {
+    background-color: orangered;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.hero .btn-hero:hover {
+    background-color: darkorange;
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+/* Button Styles */
+button.btn-hero {
+    background-color: orangered;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button.btn-hero:hover {
+    background-color: darkorange;
+    transform: translateY(-2px);
+    box-shadow: 0px 4px 15px rgba(255, 69, 0, 0.4);
+    cursor: pointer;
+}
+
+button.btn-hero:active {
+    transform: translateY(0px);
+    box-shadow: 0px 2px 8px rgba(255, 69, 0, 0.3);
+}
+
+/* Section Styles */
+section {
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(128, 128, 128, 0.3);
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+h2, h3 {
+    color: orangered;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Service Cards */
+.service-card {
+    border: 1px solid grey;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: lightgrey;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.service-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Contact Info Box */
+.contact-info {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+.contact-info i {
+    color: orangered;
+    margin-right: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+footer h5 {
+    color: orangered;
+    margin-bottom: 20px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: orangered;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 20px;
+    }
+
+    .navbar-nav .nav-link {
+        margin: 10px 0;
+    }
+}
